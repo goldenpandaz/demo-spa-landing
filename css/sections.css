@@ -1,0 +1,492 @@
+/* ==========================================================================
+   SECCIONES — estilos específicos de cada bloque de la landing.
+   Estructura fija (cap. 5 del playbook): Hero, Servicios, Galería,
+   Beneficios, CTA intermedio, Testimonios, Mapa+Contacto.
+   Servicios y Beneficios comparten .cards-grid (definida en components.css).
+   ========================================================================== */
+
+/* ---- Hero ---- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: var(--navbar-height);
+  background:
+    linear-gradient(160deg, rgba(var(--color-dark-rgb), 0.88) 0%, rgba(var(--color-dark-rgb), 0.55) 55%, rgba(var(--color-primary-rgb), 0.55) 100%),
+    url("../assets/images/hero.png") center 30% / cover no-repeat;
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+}
+
+.hero .badge {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.hero h1 {
+  color: var(--color-white);
+  font-size: var(--fs-2xl);
+  margin-bottom: var(--space-md);
+}
+
+.hero h1 span {
+  color: var(--color-brand-accent);
+}
+
+.hero p {
+  color: var(--color-on-dark);
+  font-size: var(--fs-md);
+  margin-bottom: var(--space-lg);
+}
+
+.hero__actions {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.hero__wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+/* ---- Hero boutique: variante más premium para esta demo ----
+   Texto centrado y angosto (look editorial, no "hero genérico de agencia"),
+   overlay más sutil (menos negro encima de la foto) y más aire vertical
+   arriba/abajo del contenido para que respire como un spa boutique. */
+.hero--boutique {
+  justify-content: center;
+  padding-block: calc(var(--navbar-height) + var(--space-2xl));
+  text-align: center;
+  background:
+    linear-gradient(180deg, rgba(var(--color-dark-rgb), 0.5) 0%, rgba(var(--color-dark-rgb), 0.28) 45%, rgba(var(--color-dark-rgb), 0.72) 100%),
+    url("../assets/images/hero.png") center 30% / cover no-repeat;
+}
+
+.hero--boutique .hero__inner {
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.hero--boutique .hero__actions {
+  justify-content: center;
+}
+
+.hero__divider {
+  display: block;
+  width: 44px;
+  height: 2px;
+  margin: var(--space-md) auto;
+  background: var(--color-brand-accent);
+}
+
+/* ---- Servicios / Beneficios (.cards-grid vive en components.css) ---- */
+
+/* ---- Servicios como franja compacta: complemento breve, no protagonista.
+   A diferencia de .cards-grid (Beneficios/Testimonios), acá no hay cards
+   grandes con sombra — solo píldoras chicas en una fila, para que la
+   sección no compita visualmente con "Nuestros paquetes". ---- */
+.section--compact {
+  padding-block: var(--space-xl);
+}
+
+.section-kicker {
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: var(--fs-md);
+  color: var(--color-brand-darker);
+  margin-bottom: var(--space-md);
+}
+
+.services-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+.services-strip__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-heading);
+  font-size: var(--fs-sm);
+  color: var(--color-brand-darker);
+}
+
+.services-strip__item .icon {
+  color: var(--color-brand);
+}
+
+/* ---- Paquetes: sección protagonista de esta demo ----
+   Tarjetas horizontales con imagen alternada izq/der/izq (ritmo editorial),
+   en vez de una grilla pareja de cards. Cada paquete lleva precio, nombre,
+   2 líneas de descripción y su propio CTA de WhatsApp. */
+.packages {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-xl) + var(--space-sm));
+}
+
+.package {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.package--reverse {
+  flex-direction: row-reverse;
+}
+
+.package__media {
+  flex: 1 1 45%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.package__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  /* Mismo tratamiento fotográfico que la galería, ver .gallery__item img */
+  filter: saturate(0.9) brightness(1.03);
+}
+
+.package__content {
+  flex: 1 1 55%;
+}
+
+.package__price {
+  display: inline-block;
+  padding: var(--space-2xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-alt);
+  color: var(--color-brand-dark);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  margin-bottom: var(--space-xs);
+}
+
+.package__content h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.package__content p {
+  margin-bottom: var(--space-xs);
+}
+
+.package__content .btn {
+  margin-top: var(--space-sm);
+}
+
+/* ---- Galería ---- */
+/* Masonry editorial vía CSS Grid + grid-auto-flow: dense: en vez de una
+   grilla pareja "de catálogo", cada foto tiene uno de tres tamaños
+   (--lg / --md / --sm) para que el conjunto se sienta curado, no repetido.
+   El grid rellena los huecos automáticamente (dense), así el orden del
+   HTML no tiene que coincidir con la columna final. */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 130px;
+  grid-auto-flow: dense;
+  gap: var(--space-md);
+}
+
+.gallery__item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  grid-row: span 1;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base), filter var(--transition-base);
+  /* Tratamiento fotográfico consistente: baja un poco la saturación y sube
+     el brillo para que todas las fotos (de fuentes distintas) se sientan
+     una misma paleta curada, no imágenes sueltas. */
+  filter: saturate(0.9) brightness(1.03);
+}
+
+.gallery__item:hover img {
+  transform: scale(1.06);
+  filter: saturate(1) brightness(1.03);
+}
+
+.gallery__item--lg {
+  grid-column: span 2;
+  grid-row: span 3;
+}
+
+.gallery__item--md {
+  grid-row: span 2;
+}
+
+.gallery__item--sm {
+  grid-row: span 1;
+}
+
+/* ---- CTA intermedio: banner de una línea con botón fuerte ---- */
+.cta-banner {
+  position: relative;
+  overflow: hidden;
+  /* Un poco más de aire que el default, en línea con el resto de las
+     secciones ya más espaciadas (dirección zen). */
+  padding-block: calc(var(--space-xl) + var(--space-sm));
+  background: var(--gradient-dark);
+  text-align: center;
+}
+
+.cta-banner__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.cta-banner h2 {
+  color: var(--color-white);
+}
+
+.cta-banner p {
+  color: var(--color-on-dark);
+  margin-top: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+/* ---- Testimonios ---- */
+.testimonial {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial__quote-icon {
+  color: var(--color-brand-accent);
+  opacity: 0.5;
+  margin-bottom: var(--space-sm);
+}
+
+.testimonial__quote-icon .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.testimonial blockquote {
+  color: var(--color-text);
+  flex-grow: 1;
+}
+
+.testimonial__author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.testimonial__author strong {
+  display: block;
+  font-family: var(--font-heading);
+  color: var(--color-brand-darker);
+  font-size: var(--fs-sm);
+}
+
+.testimonial__author span {
+  display: block;
+  color: var(--color-text-muted);
+  font-size: var(--fs-xs);
+}
+
+.testimonial__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--color-bg-alt);
+}
+
+.testimonial__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---- Mapa + Contacto (formulario) ---- */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.contact__info {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.contact__info ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.contact__info li {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+  color: var(--color-text-muted);
+}
+
+.contact__info li a {
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.contact__info li a:hover {
+  color: var(--color-brand);
+}
+
+.contact__info .icon {
+  color: var(--color-brand);
+  margin-top: 0.15em;
+  flex-shrink: 0;
+}
+
+.contact__map {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 16 / 10;
+}
+
+.contact__map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* ---- Formulario de contacto ---- */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-lg);
+}
+
+.form__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.form__field label {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  color: var(--color-brand-darker);
+}
+
+.form__field input,
+.form__field textarea {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  transition: border-color var(--transition-fast);
+}
+
+.form__field input:focus,
+.form__field textarea:focus {
+  border-color: var(--color-brand);
+}
+
+.form__field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form .btn {
+  align-self: flex-start;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 170px;
+  }
+
+  .gallery__item--lg {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .gallery__item--md {
+    grid-row: span 1;
+  }
+
+  .package,
+  .package--reverse {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-md);
+  }
+
+  .package__media {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 220px;
+  }
+
+  .gallery__item--lg,
+  .gallery__item--md,
+  .gallery__item--sm {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

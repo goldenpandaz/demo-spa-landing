@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spa Bienestar Zen — Cartagena</title>
+  <meta name="description" content="Spa Bienestar Zen en Cartagena: masajes, faciales y rituales de bienestar en un ambiente relajante y natural.">
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Reemplazar la URL de Google Fonts por las tipografías del rubro (ver cap. 6 y 13 del playbook) -->
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Orden importa: variables primero (paleta/tipografía), después el resto -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <!-- Dirección "spa boutique": texto centrado y angosto, más aire vertical,
+         overlay más sutil que el resto de las demos (ver css/sections.css). -->
+    <section id="inicio" class="hero hero--boutique">
+      <div class="hero__blobs" aria-hidden="true"><span></span><span></span></div>
+
+      <div class="container hero__inner">
+        <span class="badge">Spa boutique · Cartagena</span>
+        <span class="hero__divider" aria-hidden="true"></span>
+        <h1>Un respiro <span>para vos</span></h1>
+        <p>Ritual de calma, aromas y manos expertas en el corazón de Cartagena.</p>
+        <div class="hero__actions">
+          <a href="https://wa.me/573128622945" target="_blank" rel="noopener" class="btn btn--accent">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.35 0-2.6-.32-3.7-.9L3 21l1.9-5.7A8.46 8.46 0 0 1 3.5 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5Z"/><path fill="currentColor" stroke="none" d="M16.4 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.1-.3.2-.5.1-.7-.3-1.4-.8-2-1.4-.5-.5-1-1.1-1.4-1.8-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5-.1.5-.2 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2Z"/></svg>
+            Reserva tu momento de bienestar
+          </a>
+          <a href="#paquetes" class="btn btn--outline">Ver paquetes</a>
+        </div>
+      </div>
+
+      <div class="bubbles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+      <div class="hero__wave wave-divider wave-divider--to-surface" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,55 C480,68 960,42 1440,55 L1440,100 L0,100 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= NUESTROS PAQUETES ================= -->
+    <!-- Sección protagonista de esta demo: 3 tarjetas horizontales con imagen
+         alternada (izq/der/izq) para dar ritmo editorial, no una grilla pareja.
+         Precio + 2 líneas de descripción por paquete (ver css/sections.css). -->
+    <section id="paquetes" class="section section--bloom">
+      <div class="section-blobs" aria-hidden="true"><span></span><span></span></div>
+
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="ornament">
+            <span class="ornament__line" aria-hidden="true"></span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="eyebrow">Nuestros paquetes</span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="ornament__line" aria-hidden="true"></span>
+          </div>
+          <h2>Rituales pensados para vos</h2>
+          <p>Combinamos nuestros servicios en experiencias completas: elegí cómo querés sentirte al salir.</p>
+        </div>
+
+        <div class="packages">
+          <article class="package" data-reveal>
+            <div class="package__media">
+              <img src="assets/images/galeria-1.png" alt="Camilla de masajes lista para el Ritual de Relax" loading="lazy">
+            </div>
+            <div class="package__content">
+              <span class="package__price">Desde $180.000 COP</span>
+              <h3>Ritual de Relax</h3>
+              <p>Masaje relajante de 60 minutos con aceites tibios y aromaterapia a elección.</p>
+              <p>Incluye acceso a la sala de descanso con infusión de bienvenida.</p>
+              <a href="https://wa.me/573128622945?text=Hola%2C%20quiero%20reservar%20el%20Ritual%20de%20Relax" target="_blank" rel="noopener" class="btn btn--brand">Reservar este ritual</a>
+            </div>
+          </article>
+
+          <article class="package package--reverse" data-reveal>
+            <div class="package__media">
+              <img src="assets/images/galeria-3.png" alt="Productos naturales usados en el paquete Día de Bienestar" loading="lazy">
+            </div>
+            <div class="package__content">
+              <span class="package__price">Desde $320.000 COP</span>
+              <h3>Día de Bienestar</h3>
+              <p>Masaje descontracturante + facial hidratante, pensados para un día completo de cuidado.</p>
+              <p>Sumá manicure express y salí con el cuerpo, la piel y las manos renovadas.</p>
+              <a href="https://wa.me/573128622945?text=Hola%2C%20quiero%20reservar%20el%20D%C3%ADa%20de%20Bienestar" target="_blank" rel="noopener" class="btn btn--brand">Reservar este día</a>
+            </div>
+          </article>
+
+          <article class="package" data-reveal>
+            <div class="package__media">
+              <img src="assets/images/galeria-5.png" alt="Rincón preparado para la experiencia Escape Total" loading="lazy">
+            </div>
+            <div class="package__content">
+              <span class="package__price">Desde $450.000 COP</span>
+              <h3>Escape Total</h3>
+              <p>Nuestra experiencia más completa: masaje, facial, exfoliación corporal y ritual de pies.</p>
+              <p>Tres horas dedicadas por completo a vos, con snack saludable incluido al finalizar.</p>
+              <a href="https://wa.me/573128622945?text=Hola%2C%20quiero%20reservar%20el%20Escape%20Total" target="_blank" rel="noopener" class="btn btn--brand">Reservar este escape</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS (complemento breve, no protagonista) ================= -->
+    <!-- Los paquetes son el foco de la página; esto es solo el listado a la
+         carta para quien prefiera un servicio suelto. Franja compacta, sin
+         cards grandes, para no competir visualmente con .packages. -->
+    <section id="servicios" class="section section--compact section--alt">
+      <div class="container">
+        <p class="section-kicker" data-reveal>También disponibles a la carta</p>
+        <ul class="services-strip" data-reveal>
+          <li class="services-strip__item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18c-4-1-7-4-7-8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4-3 7-7 8"/><path d="M12 22v-9"/></svg>
+            Masajes
+          </li>
+          <li class="services-strip__item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            Faciales
+          </li>
+          <li class="services-strip__item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a2.9 2.9 0 0 0-4.1 0l-9.9 9.9L5 19l4.5-1.8 9.9-9.9a2.9 2.9 0 0 0 0-4.1Z"/><path d="M3 21h9"/></svg>
+            Manicure y pedicure
+          </li>
+          <li class="services-strip__item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M5 9l7-7 7 7M5 15l7 7 7-7"/></svg>
+            Depilación
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="ornament">
+            <span class="ornament__line" aria-hidden="true"></span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="eyebrow">Conocenos</span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="ornament__line" aria-hidden="true"></span>
+          </div>
+          <h2>Galería</h2>
+        </div>
+
+        <div class="gallery lightbox-gallery" data-reveal>
+          <div class="gallery__item gallery__item--lg"><img src="assets/images/galeria-1.png" alt="Camilla de masajes lista en una sala de tratamiento con luz cálida" loading="lazy"></div>
+          <div class="gallery__item gallery__item--sm"><img src="assets/images/galeria-2.png" alt="Velas aromáticas encendidas junto a piedras de spa" loading="lazy"></div>
+          <div class="gallery__item gallery__item--md"><img src="assets/images/galeria-3.png" alt="Productos naturales para faciales sobre una bandeja de madera" loading="lazy"></div>
+          <div class="gallery__item gallery__item--md"><img src="assets/images/galeria-4.png" alt="Sala de relajación con toallas dobladas y aromas suaves" loading="lazy"></div>
+          <div class="gallery__item gallery__item--sm"><img src="assets/images/galeria-5.png" alt="Rincón de manicure con esmaltes y utensilios ordenados" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BENEFICIOS ("Por qué elegirnos") ================= -->
+    <section id="beneficios" class="section section--alt">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="ornament">
+            <span class="ornament__line" aria-hidden="true"></span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="eyebrow">Por qué elegirnos</span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="ornament__line" aria-hidden="true"></span>
+          </div>
+          <h2>La experiencia</h2>
+        </div>
+
+        <div class="cards-grid">
+          <div class="card" data-reveal>
+            <div class="card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v2M5.6 5.6l1.4 1.4M3 12h2M5.6 18.4l1.4-1.4M18.4 5.6 17 7M21 12h-2M18.4 18.4 17 17"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Ambiente relajante</h3>
+            <p>Espacios pensados con luz cálida, aromas y música suave para desconectar.</p>
+          </div>
+          <div class="card" data-reveal>
+            <div class="card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Terapeutas certificadas</h3>
+            <p>Profesionales formadas en técnicas de masaje y estética facial.</p>
+          </div>
+          <div class="card" data-reveal>
+            <div class="card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+            </div>
+            <h3>Productos naturales</h3>
+            <p>Aceites y cremas de origen natural, suaves con cada tipo de piel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA INTERMEDIO ================= -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner" data-reveal>
+        <h2>Regalate un momento</h2>
+        <p>Agendá tu cita y salí de acá renovada, sin apuro y sin culpa.</p>
+        <a href="https://wa.me/573128622945" target="_blank" rel="noopener" class="btn btn--accent">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.35 0-2.6-.32-3.7-.9L3 21l1.9-5.7A8.46 8.46 0 0 1 3.5 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5Z"/><path fill="currentColor" stroke="none" d="M16.4 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.1-.3.2-.5.1-.7-.3-1.4-.8-2-1.4-.5-.5-1-1.1-1.4-1.8-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5-.1.5-.2 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.1-.4-.2Z"/></svg>
+          Reserva tu momento de bienestar
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIOS ================= -->
+    <!-- Placeholder hasta tener reseñas reales del cliente (marcar como ficticios internamente, cap. 12) -->
+    <section id="testimonios" class="section">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="ornament">
+            <span class="ornament__line" aria-hidden="true"></span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="eyebrow">Lo que dicen de nosotros</span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="ornament__line" aria-hidden="true"></span>
+          </div>
+          <h2>Testimonios</h2>
+        </div>
+
+        <div class="cards-grid">
+          <div class="card testimonial" data-reveal>
+            <span class="testimonial__quote-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 17c-2 0-3.5-1.5-3.5-4S5 8 8 8v2.2c-1.3 0-2 .8-2 2.3.2 0 .4-.1.6-.1 1.2 0 2.1.9 2.1 2.1S9.2 17 8 17H7Zm9 0c-2 0-3.5-1.5-3.5-4S14 8 17 8v2.2c-1.3 0-2 .8-2 2.3.2 0 .4-.1.6-.1 1.2 0 2.1.9 2.1 2.1S17.2 17 16 17h-1Z"/></svg>
+            </span>
+            <blockquote>"Salí de ahí como flotando. La atención fue cálida desde que entré hasta que me fui."</blockquote>
+            <div class="testimonial__author">
+              <span class="testimonial__avatar" aria-hidden="true"><img src="assets/images/testimonio-1.png" alt=""></span>
+              <div>
+                <strong>Valentina Ríos</strong>
+                <span>Cliente</span>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial" data-reveal>
+            <span class="testimonial__quote-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 17c-2 0-3.5-1.5-3.5-4S5 8 8 8v2.2c-1.3 0-2 .8-2 2.3.2 0 .4-.1.6-.1 1.2 0 2.1.9 2.1 2.1S9.2 17 8 17H7Zm9 0c-2 0-3.5-1.5-3.5-4S14 8 17 8v2.2c-1.3 0-2 .8-2 2.3.2 0 .4-.1.6-.1 1.2 0 2.1.9 2.1 2.1S17.2 17 16 17h-1Z"/></svg>
+            </span>
+            <blockquote>"El masaje descontracturante me cambió la semana. Ambiente tranquilo y sin apuros."</blockquote>
+            <div class="testimonial__author">
+              <span class="testimonial__avatar" aria-hidden="true"><img src="assets/images/testimonio-2.png" alt=""></span>
+              <div>
+                <strong>Camila Restrepo</strong>
+                <span>Cliente</span>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial" data-reveal>
+            <span class="testimonial__quote-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 17c-2 0-3.5-1.5-3.5-4S5 8 8 8v2.2c-1.3 0-2 .8-2 2.3.2 0 .4-.1.6-.1 1.2 0 2.1.9 2.1 2.1S9.2 17 8 17H7Zm9 0c-2 0-3.5-1.5-3.5-4S14 8 17 8v2.2c-1.3 0-2 .8-2 2.3.2 0 .4-.1.6-.1 1.2 0 2.1.9 2.1 2.1S17.2 17 16 17h-1Z"/></svg>
+            </span>
+            <blockquote>"El facial dejó mi piel increíble y las chicas son súper profesionales."</blockquote>
+            <div class="testimonial__author">
+              <span class="testimonial__avatar" aria-hidden="true"><img src="assets/images/testimonio-3.png" alt=""></span>
+              <div>
+                <strong>Daniela Ospina</strong>
+                <span>Cliente</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MAPA + CONTACTO ================= -->
+    <section id="contacto" class="section section--alt">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="ornament">
+            <span class="ornament__line" aria-hidden="true"></span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="eyebrow">Escribinos</span>
+            <svg class="ornament__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 3.5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6.5 5-10Z"/></svg>
+            <span class="ornament__line" aria-hidden="true"></span>
+          </div>
+          <h2>Contacto</h2>
+          <p>Reservá tu momento de bienestar, te esperamos con los brazos abiertos.</p>
+        </div>
+
+        <div class="contact">
+          <div data-reveal>
+            <div class="contact__info">
+              <h3>Información</h3>
+              <ul>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+                  <span>Calle del Bienestar #5-22, Cartagena</span>
+                </li>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                  <span>Todos los días: 9:00 a.m. – 8:00 p.m.</span>
+                </li>
+                <li>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.35 0-2.6-.32-3.7-.9L3 21l1.9-5.7A8.46 8.46 0 0 1 3.5 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5Z"/></svg>
+                  <a href="https://wa.me/573128622945" target="_blank" rel="noopener">312 862 2945</a>
+                </li>
+              </ul>
+            </div>
+            <div class="contact__map">
+              <!-- Reemplazar el src por el embed real de Google Maps de la dirección del cliente -->
+              <iframe src="https://www.google.com/maps?q=Calle+del+Bienestar+%235-22,+Cartagena,+Colombia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Spa Bienestar Zen"></iframe>
+            </div>
+          </div>
+
+          <!-- Formulario simple vía mailto: (sin backend). Para producción real,
+               conectar a Formspree/Web3Forms con el email del cliente. -->
+          <form class="form" action="mailto:contacto@bienestarzen.com" method="post" enctype="text/plain" data-reveal>
+            <div class="form__field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="Nombre" required>
+            </div>
+            <div class="form__field">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="Teléfono" required>
+            </div>
+            <div class="form__field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="Mensaje" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--brand">Enviar mensaje</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Componentes primero (definen los templates), main.js al final (los inyecta y agrega la interacción) -->
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
