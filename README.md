@@ -2,7 +2,7 @@
 
 Landing de una sola página instanciada desde la plantilla base (`demos/_plantilla-base`)
 para el rubro **spa**, siguiendo el cap. 6 del playbook de ventas
-(`.docs/playbook-ventas-landing-pages.md`).
+(`.docs/plan-de-proyecto/playbook-ventas-landing-pages.md`).
 
 ## Cómo verla
 
