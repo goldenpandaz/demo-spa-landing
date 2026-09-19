@@ -20,7 +20,7 @@ Doble clic en `index.html`. No necesita servidor ni instalar nada.
   - `--color-secondary`: `#5C6F55` (verde apagado)
   - `--color-accent`: `#B8935B` (dorado terroso)
   - `--color-accent-light`: `#D9BE8E` (dorado claro)
-  - `--color-bg-alt`: `#EFE6DD` (beige cálido)
+  - `--color-bg-alt`: `#EFE6DD` (beige cálido)a
 - **Tipografía**: `Cormorant Garamond` (headings) + `Josefin Sans` (body)
 
 ## Estructura
