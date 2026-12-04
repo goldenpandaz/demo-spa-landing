@@ -160,3 +160,46 @@ No se tocó `css/variables.css` (paleta/tipografías) ni `css/reset.css`. El cop
 contacto (WhatsApp, dirección, email) y los IDs/clases de los que depende `js/main.js`
 (`#navbar`, `#navbar-toggle`, `#navbar-links`, `#footer-year`, `.lightbox-gallery`,
 `[data-reveal]`) se mantuvieron intactos en las tres rondas.
+
+## Ronda 4 — movimiento de serenidad (GSAP + ScrollTrigger)
+
+Sigue siendo un sitio 100% estático: abre con doble clic en `index.html` (`file://`),
+sin servidor, sin build, sin npm. Scripts clásicos con `defer`, rutas relativas.
+
+**Archivos nuevos**
+
+- `js/animaciones.js` — todas las animaciones de scroll/entrada (GSAP 3.12.5 +
+  ScrollTrigger desde cdnjs, con SRI y `crossorigin`).
+- `css/efectos.css` — capa visual final: círculos concéntricos que respiran, hojas SVG,
+  brillo de botones, hover con elevación, subrayado animado, foco visible, pulso del
+  botón de WhatsApp, barra de progreso. Solo `transform`/`opacity`.
+
+**Qué hace**
+
+- Hero: capa de imagen propia (`.hero__bg`) con parallax suave, titular que entra por
+  palabras con desenfoque leve, CTA con barrido de luz periódico, hojas con parallax lento.
+- Scroll: títulos por palabras, ornamentos que se dibujan, paquetes con entrada lateral y
+  profundidad en la foto, píldoras de servicios, galería escalonada con profundidad,
+  tarjetas y testimonios con entrada suave, barra de progreso, navegación que se oculta
+  al bajar y reaparece al subir, botón flotante de WhatsApp con pulso.
+- No hay contadores (la demo no tiene cifras reales) ni línea de proceso (no hay sección
+  de proceso/rituales con pasos): no se inventaron.
+- Mejoras de la revisión: contraste del acento (`--fx-accent-text`, `--fx-accent-strong`
+  en `efectos.css`; las variables de `variables.css` no se tocaron), `100svh` en el hero,
+  menos padding en celular, `autocomplete` en el formulario, metadatos Open Graph/Twitter,
+  `canonical` y `theme-color`, preload del hero.
+- `[data-reveal]` ya no oculta por CSS (antes, si fallaba el JS, quedaba invisible).
+
+**Interruptores**
+
+- `ANIMACIONES_ACTIVAS` (primera línea de `js/animaciones.js`): `false` apaga todo el
+  movimiento de GSAP; la página queda completa y estática.
+- `prefers-reduced-motion: reduce` apaga GSAP y también las animaciones CSS decorativas.
+- Si el CDN no carga o el script falla (hay `try/catch` que deshace todo), la página se
+  ve completa. En celular (`max-width: 768px`) o equipos modestos: duraciones 30% más
+  cortas, sin parallax ni desenfoque.
+- Para quitar solo lo decorativo: borrar `.rings` y `.deco` del HTML.
+
+**Pendiente**: las imágenes `hero.png`, `galeria-1.png`, `galeria-2.png` pesan ~2 MB
+cada una (PNG); convertir a WebP/JPG mejoraría mucho la carga. No se hizo para no
+tocar los assets.

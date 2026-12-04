@@ -6,7 +6,22 @@
   <title>Spa Bienestar Zen — Cartagena</title>
   <meta name="description" content="Spa Bienestar Zen en Cartagena: masajes, faciales y rituales de bienestar en un ambiente relajante y natural.">
 
+  <meta name="theme-color" content="#3B4A3D">
+  <link rel="canonical" href="https://goldenpandaz.github.io/demo-spa-landing/">
+
+  <!-- Open Graph / redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Spa Bienestar Zen">
+  <meta property="og:title" content="Spa Bienestar Zen — Cartagena">
+  <meta property="og:description" content="Masajes, faciales y rituales de bienestar en un ambiente relajante y natural. Reserva tu momento por WhatsApp.">
+  <meta property="og:url" content="https://goldenpandaz.github.io/demo-spa-landing/">
+  <meta property="og:image" content="https://goldenpandaz.github.io/demo-spa-landing/assets/images/hero.png">
+  <meta property="og:image:alt" content="Ambiente de calma en Spa Bienestar Zen">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preload" as="image" href="assets/images/hero.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +35,8 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/sections.css">
+  <!-- Capa de movimiento/serenidad: va al final para poder refinar lo anterior sin tocarlo -->
+  <link rel="stylesheet" href="css/efectos.css">
 </head>
 <body>
 
@@ -31,7 +48,12 @@
     <!-- Dirección "spa boutique": texto centrado y angosto, más aire vertical,
          overlay más sutil que el resto de las demos (ver css/sections.css). -->
     <section id="inicio" class="hero hero--boutique">
+      <div class="hero__bg" aria-hidden="true"></div>
       <div class="hero__blobs" aria-hidden="true"><span></span><span></span></div>
+      <div class="rings" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <span class="deco deco--a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
+      <span class="deco deco--b" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
+      <span class="deco deco--c" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
 
       <div class="container hero__inner">
         <span class="badge">Spa boutique · Cartagena</span>
@@ -62,6 +84,8 @@
          Precio + 2 líneas de descripción por paquete (ver css/sections.css). -->
     <section id="paquetes" class="section section--bloom">
       <div class="section-blobs" aria-hidden="true"><span></span><span></span></div>
+      <span class="deco deco--d" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
+      <span class="deco deco--e" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
 
       <div class="container">
         <div class="section-heading" data-reveal>
@@ -213,6 +237,7 @@
 
     <!-- ================= CTA INTERMEDIO ================= -->
     <section class="cta-banner">
+      <div class="rings rings--soft" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="container cta-banner__inner" data-reveal>
         <h2>Regálate un momento</h2>
         <p>Agenda tu cita y sal de acá renovada, sin apuro y sin culpa.</p>
@@ -225,7 +250,9 @@
 
     <!-- ================= TESTIMONIOS ================= -->
     <!-- Placeholder hasta tener reseñas reales del cliente (marcar como ficticios internamente, cap. 12) -->
-    <section id="testimonios" class="section">
+    <section id="testimonios" class="section section--leaves">
+      <span class="deco deco--f" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
+      <span class="deco deco--g" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c-5.6 3.6-8 9.3-6.2 15.2.7 2.3 2.4 4.1 4.4 5.3.6.4 1.4.4 2 0 4.7-3 7.6-8.4 5.8-14.1C17.2 5.2 14.9 2.9 12 1.5Z"/><path d="M12 5v16" stroke="rgba(255,255,255,.35)" stroke-width=".6" fill="none"/></svg></span>
       <div class="container">
         <div class="section-heading" data-reveal>
           <div class="ornament">
@@ -327,11 +354,11 @@
           <form class="form" action="mailto:contacto@bienestarzen.com" method="post" enctype="text/plain" data-reveal>
             <div class="form__field">
               <label for="nombre">Nombre</label>
-              <input type="text" id="nombre" name="Nombre" required>
+              <input type="text" id="nombre" name="Nombre" autocomplete="name" required>
             </div>
             <div class="form__field">
               <label for="telefono">Teléfono</label>
-              <input type="tel" id="telefono" name="Teléfono" required>
+              <input type="tel" id="telefono" name="Teléfono" autocomplete="tel" inputmode="tel" required>
             </div>
             <div class="form__field">
               <label for="mensaje">Mensaje</label>
@@ -351,5 +378,10 @@
   <script src="js/components/navbar.js"></script>
   <script src="js/components/footer.js"></script>
   <script src="js/main.js"></script>
+
+  <!-- GSAP 3.12.5 + ScrollTrigger (cdnjs, con SRI). Si el CDN falla, la página se ve completa sin animaciones. -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script defer src="js/animaciones.js"></script>
 </body>
 </html>
